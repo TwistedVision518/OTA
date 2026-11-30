@@ -91,3 +91,21 @@ Added back Pixel Launcher in quickswitch
 fixed hotspot network not showing up on other devices
 Switched to low-end blur 
 
+
+#######################################################################################################
+
+November 30th  2026
+
+Synced with latest source 
+Various tuning to powerhint and adpf to optimize high active battery drain and performance 
+Introduce PacmanParts
+Raise the  position of the  portrait volume panel
+Increased zram 
+Tweaked swappiness
+Various fixes  and optimizations
+Reduced heating 
+Stopped unnecessary log spam causing jank
+Fixed ColorOS animation in launcher3 by properly adapting adpf (using default animations with blur is good now as well)
+Using  my fork of the LunarisDialer 
+
+
