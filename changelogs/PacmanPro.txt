@@ -109,3 +109,10 @@ Fixed ColorOS animation in launcher3 by properly adapting adpf (using default an
 Using  my fork of the LunarisDialer 
 
 
+#######################################################################################################
+
+December 7th 2026
+
+Synced with latest source
+Reduced battery usage using adpf even more
+
