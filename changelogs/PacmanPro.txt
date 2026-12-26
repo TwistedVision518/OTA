@@ -116,3 +116,10 @@ December 7th 2026
 Synced with latest source
 Reduced battery usage using adpf even more
 
+#######################################################################################################
+
+December 26th 
+
+Synced with latest source 
+Updated my fork of the lunaris dialer with the latest upstream changes 
+
