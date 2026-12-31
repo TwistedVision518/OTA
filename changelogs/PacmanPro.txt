@@ -123,3 +123,11 @@ December 26th
 Synced with latest source 
 Updated my fork of the lunaris dialer with the latest upstream changes 
 
+
+#######################################################################################################
+December 31st
+
+Synced with latest source 
+Updated my fork of LunarisDialer 
+fix vulkan issue 
+
